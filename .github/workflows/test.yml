@@ -1,0 +1,17 @@
+name: Simple demo with email step
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 25ds1000076@ds.study.iitm.ac.in - Say hello
+        run: echo "Hello from 25DS1000076 TANVI JAIN"
